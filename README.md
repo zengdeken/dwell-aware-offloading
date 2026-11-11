@@ -1,14 +1,16 @@
 # Dwell-Aware Block Training for Contract-Conditioned Offloading
 
-Reference implementation and frozen evaluation records for the paper
+Reference implementation and frozen evaluation records for the manuscript
 
 > **Dwell-Aware Block Training for Contract-Conditioned Offloading in
 > Multi-Tier Wireless Edge Networks**
+>
+> Submitted to *Ad Hoc Networks* (Elsevier); under review.
 
 A single contract-conditioned PPO policy serves every quality-of-service tier
 of a wireless edge node. This repository contains the environment, the
 training protocol, all baselines, the test suite, and the per-run evaluation
-records behind every number in the paper.
+records behind every number in the manuscript.
 
 ## The problem in one paragraph
 
@@ -147,13 +149,18 @@ MIT — see `LICENSE`.
 
 ## Citation
 
+If you use this code, please cite the manuscript:
+
 ```bibtex
-@article{zeng2026dwell,
-  title   = {Dwell-Aware Block Training for Contract-Conditioned Offloading
-             in Multi-Tier Wireless Edge Networks},
-  author  = {Zeng, Deken and Li, Hailong and Shen, Xieyang and Luo, Mei
-             and Liu, Honggeng},
-  journal = {Ad Hoc Networks},
-  year    = {2026}
+@unpublished{zeng2026dwell,
+  title  = {Dwell-Aware Block Training for Contract-Conditioned Offloading
+            in Multi-Tier Wireless Edge Networks},
+  author = {Zeng, Deken and Li, Hailong and Shen, Xieyang and Luo, Mei
+            and Liu, Honggeng},
+  note   = {Manuscript submitted to Ad Hoc Networks},
+  year   = {2026}
 }
 ```
+
+The `journal` field will be filled in once the manuscript is accepted for
+publication.
