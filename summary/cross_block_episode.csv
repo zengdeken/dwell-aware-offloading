@@ -1,0 +1,7 @@
+run,records,valid_rate,cost_mean,violation_mean,fullstrict_valid,contracts_total
+cross_bh/rev2_cross_H200__lambda50_b5_s1234,4,1.0,3.878118,0.210798,4,4
+cross_bh/rev2_cross_H200__lambda50_b5_s2234,4,1.0,3.814821,0.196487,4,4
+cross_bh/rev2_cross_H200__lambda50_b5_s3234,4,1.0,3.801568,0.22115,4,4
+cross_bh/rev2_cross_H400__lambda50_b2_s1234,4,0.75,3.989871,0.340749,3,4
+cross_bh/rev2_cross_H400__lambda50_b2_s2234,4,0.25,4.693352,0.544498,1,4
+cross_bh/rev2_cross_H400__lambda50_b2_s3234,4,0.25,4.543982,5.432306,1,4

@@ -1,0 +1,134 @@
+[
+ {
+  "completion_met": false,
+  "contract": "K0_base",
+  "contract_stationary": false,
+  "cost": 4.070444510884006,
+  "delay_margin": [
+   -1.562811205826807,
+   -0.7973069147411831
+  ],
+  "delay_met": false,
+  "eta_margin": [
+   -0.24600626572287052,
+   -0.2721564404216188
+  ],
+  "full_contract_met": false,
+  "lambda_f": 50.0,
+  "physical_stationary": true,
+  "price_stationary": false,
+  "seed": 3234,
+  "stationarity_known": true,
+  "tier_completion": [
+   0.1339937342771295,
+   0.27784355957838125,
+   0.513908963825545
+  ],
+  "tier_norm_delay": [
+   3.562811205826807,
+   2.547306914741183,
+   1.7732742669372648
+  ],
+  "valid_full_contract_met": false,
+  "violation": 3.1025032244346544
+ },
+ {
+  "completion_met": false,
+  "contract": "K1_loose_eta",
+  "contract_stationary": false,
+  "cost": 4.070629735517339,
+  "delay_margin": [
+   -1.562720149702232,
+   -0.7972592365147451
+  ],
+  "delay_met": false,
+  "eta_margin": [
+   -0.2160062657228705,
+   -0.24218144042161882
+  ],
+  "full_contract_met": false,
+  "lambda_f": 50.0,
+  "physical_stationary": true,
+  "price_stationary": false,
+  "seed": 3234,
+  "stationarity_known": true,
+  "tier_completion": [
+   0.1339937342771295,
+   0.2778185595783812,
+   0.513908963825545
+  ],
+  "tier_norm_delay": [
+   3.562720149702232,
+   2.547259236514745,
+   1.773279952351801
+  ],
+  "valid_full_contract_met": false,
+  "violation": 3.0478001889022535
+ },
+ {
+  "completion_met": false,
+  "contract": "K2_tight_eta",
+  "contract_stationary": false,
+  "cost": 4.070418964160529,
+  "delay_margin": [
+   -1.562826484657251,
+   -0.7973145271395907
+  ],
+  "delay_met": false,
+  "eta_margin": [
+   -0.27600626572287046,
+   -0.3021564404216187
+  ],
+  "full_contract_met": false,
+  "lambda_f": 50.0,
+  "physical_stationary": true,
+  "price_stationary": false,
+  "seed": 3234,
+  "stationarity_known": true,
+  "tier_completion": [
+   0.1339937342771295,
+   0.27784355957838125,
+   0.513908963825545
+  ],
+  "tier_norm_delay": [
+   3.562826484657251,
+   2.5473145271395907,
+   1.7732732302222818
+  ],
+  "valid_full_contract_met": false,
+  "violation": 3.15749863776232
+ },
+ {
+  "completion_met": false,
+  "contract": "K3_tight_dly",
+  "contract_stationary": false,
+  "cost": 4.066275138352989,
+  "delay_margin": [
+   -1.7161651189623175,
+   -1.00154596087758
+  ],
+  "delay_met": false,
+  "eta_margin": [
+   -0.24656534019777832,
+   -0.2728306506973597
+  ],
+  "full_contract_met": false,
+  "lambda_f": 50.0,
+  "physical_stationary": true,
+  "price_stationary": false,
+  "seed": 3234,
+  "stationarity_known": true,
+  "tier_completion": [
+   0.1334346598022217,
+   0.27716934930264037,
+   0.5154310139320364
+  ],
+  "tier_norm_delay": [
+   3.5661651189623176,
+   2.55154596087758,
+   1.7708582863593654
+  ],
+  "valid_full_contract_met": false,
+  "violation": 3.3813439652635107
+ }
+]

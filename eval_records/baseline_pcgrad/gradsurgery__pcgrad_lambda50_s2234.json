@@ -1,0 +1,126 @@
+[
+ {
+  "completion_met": false,
+  "contract": "K0_base",
+  "cost": 3.9757303822630607,
+  "delay_margin": [
+   0.0032911616315987047,
+   -0.6895440649799429
+  ],
+  "delay_met": false,
+  "eta_margin": [
+   0.01922643150863984,
+   -0.24899783974450207
+  ],
+  "full_contract_met": false,
+  "lambda_f": 50.0,
+  "method": "gradsurgery",
+  "seed": 2234,
+  "stationarity_known": true,
+  "tier_completion": [
+   0.39922643150863985,
+   0.301002160255498,
+   0.4152304271386378
+  ],
+  "tier_norm_delay": [
+   1.9967088383684013,
+   2.439544064979943,
+   1.9098680885097163
+  ],
+  "valid_full_contract_met": false,
+  "violation": 1.697336474843017
+ },
+ {
+  "completion_met": false,
+  "contract": "K1_loose_eta",
+  "cost": 3.9794051539484343,
+  "delay_margin": [
+   0.0004776102984900277,
+   -0.6882033377681398
+  ],
+  "delay_met": false,
+  "eta_margin": [
+   0.04917291984144334,
+   -0.21942421330389394
+  ],
+  "full_contract_met": false,
+  "lambda_f": 50.0,
+  "method": "gradsurgery",
+  "seed": 2234,
+  "stationarity_known": true,
+  "tier_completion": [
+   0.3991729198414433,
+   0.3005757866961061,
+   0.41315136579064116
+  ],
+  "tier_norm_delay": [
+   1.99952238970151,
+   2.43820333776814,
+   1.892204206882778
+  ],
+  "valid_full_contract_met": false,
+  "violation": 1.6607080751474421
+ },
+ {
+  "completion_met": false,
+  "contract": "K2_tight_eta",
+  "cost": 3.969224843989476,
+  "delay_margin": [
+   0.026177276219773615,
+   -0.6834375243809259
+  ],
+  "delay_met": false,
+  "eta_margin": [
+   -0.008426270422926152,
+   -0.27753811031901476
+  ],
+  "full_contract_met": false,
+  "lambda_f": 50.0,
+  "method": "gradsurgery",
+  "seed": 2234,
+  "stationarity_known": true,
+  "tier_completion": [
+   0.4015737295770738,
+   0.3024618896809852,
+   0.4178613680590406
+  ],
+  "tier_norm_delay": [
+   1.9738227237802264,
+   2.433437524380926,
+   1.8888660847856225
+  ],
+  "valid_full_contract_met": false,
+  "violation": 1.7164928216369515
+ },
+ {
+  "completion_met": false,
+  "contract": "K3_tight_dly",
+  "cost": 3.9398945623243793,
+  "delay_margin": [
+   -0.0005820450295983548,
+   -0.847467870199538
+  ],
+  "delay_met": false,
+  "eta_margin": [
+   0.04429006154920456,
+   -0.24504805027039606
+  ],
+  "full_contract_met": false,
+  "lambda_f": 50.0,
+  "method": "gradsurgery",
+  "seed": 2234,
+  "stationarity_known": true,
+  "tier_completion": [
+   0.42429006154920457,
+   0.304951949729604,
+   0.432533713863365
+  ],
+  "tier_norm_delay": [
+   1.8505820450295984,
+   2.397467870199538,
+   1.785773628558838
+  ],
+  "valid_full_contract_met": false,
+  "violation": 1.718669599586547
+ }
+]
