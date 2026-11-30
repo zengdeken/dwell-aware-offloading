@@ -2,8 +2,8 @@
 
 Reference implementation and frozen evaluation records for the manuscript
 
-> **Dwell-Aware Block Training for Contract-Conditioned Offloading in
-> Multi-Tier Wireless Edge Networks**
+> **Dwell-Aware Block Training: Fixing Silent Contract Violations in
+> DRL-Based Edge Offloading**
 >
 > Submitted to *ICT Express* (Elsevier/KICS); under review.
 
@@ -88,6 +88,8 @@ experiment:
 | `cross_bh/` | `(B, H)` crossing at fixed slot budget |
 | `hsweep/` | episode-length sweep at `B = 1` (`H` = 200, 400, 800) |
 | `baseline_pid/`, `baseline_pcgrad/` | adaptive-penalty and gradient-surgery baselines |
+| `dpp_probe/` | non-learning drift-plus-penalty controller, probed on K0, K2, K3 with three evaluation seeds each (9 runs) |
+| `percontract_retuned/` | per-contract retuned baseline: one model and penalty scan per contract (12 runs) |
 | `capacity_fe21/` | second operating point, edge capacity cut 12.5% |
 | `scaleout_M6/` | third operating point, 1.5x scale-out at matched per-device load |
 | `scaleout_M6_dev/` | M=6 device-count exploration (not used in the paper) |

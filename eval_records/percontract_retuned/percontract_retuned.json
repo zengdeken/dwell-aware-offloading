@@ -1,0 +1,434 @@
+[
+ {
+  "key": "B_retuned_K0_base_s3234",
+  "strategy": "B_retuned",
+  "contract": "K0_base",
+  "seed": 3234,
+  "lambda_f": 50.0,
+  "violation": 0.18284824450894643,
+  "cost": 3.5294856430118067,
+  "tier_completion": [
+   0.4775187348335949,
+   0.6982087253499585,
+   0.2114637926529697
+  ],
+  "tier_norm_delay": [
+   1.2578641192445825,
+   1.0127401065903747,
+   2.659514324603586
+  ],
+  "tier_p95_norm_delay": [
+   2.535642322893348,
+   1.9946187703813352,
+   7.988871189733758
+  ],
+  "tier_starvation_rate": [
+   0.10151991102064387,
+   0.06362911442554516,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.1909643190790728,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ },
+ {
+  "key": "B_retuned_K0_base_s1234",
+  "strategy": "B_retuned",
+  "contract": "K0_base",
+  "seed": 1234,
+  "lambda_f": 50.0,
+  "violation": 0.22531126106414948,
+  "cost": 3.3430815359989157,
+  "tier_completion": [
+   0.4553053778766653,
+   0.6218264447472741,
+   0.210628262559674
+  ],
+  "tier_norm_delay": [
+   1.281802961961896,
+   1.0967965682286842,
+   2.691708531819475
+  ],
+  "tier_p95_norm_delay": [
+   2.6031410643601554,
+   2.288431236367521,
+   8.167760270738007
+  ],
+  "tier_starvation_rate": [
+   0.1117454175613984,
+   0.10463216623843667,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.22099233272558633,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ },
+ {
+  "key": "B_retuned_K0_base_s2234",
+  "strategy": "B_retuned",
+  "contract": "K0_base",
+  "seed": 2234,
+  "lambda_f": 50.0,
+  "violation": 0.21188638385980782,
+  "cost": 3.6087969440067433,
+  "tier_completion": [
+   0.4283368883593184,
+   0.6998862069127331,
+   0.2157349252594369
+  ],
+  "tier_norm_delay": [
+   1.3291294301800791,
+   1.014184903535921,
+   2.6392334070132977
+  ],
+  "tier_p95_norm_delay": [
+   2.7458235190643787,
+   2.015385909915253,
+   7.94006171717459
+  ],
+  "tier_starvation_rate": [
+   0.12768508368578135,
+   0.06487430255867711,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.21281884458321898,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ },
+ {
+  "key": "B_retuned_K1_loose_eta_s2234",
+  "strategy": "B_retuned",
+  "contract": "K1_loose_eta",
+  "seed": 2234,
+  "lambda_f": 20.0,
+  "violation": 0.33916608169202733,
+  "cost": 2.9973482888022027,
+  "tier_completion": [
+   0.36615897833658195,
+   0.5647843255924826,
+   0.215599478258748
+  ],
+  "tier_norm_delay": [
+   1.52124240308094,
+   1.1965236525658407,
+   2.659206265436824
+  ],
+  "tier_p95_norm_delay": [
+   3.4292419656770066,
+   2.6789780874563043,
+   8.044971287679429
+  ],
+  "tier_starvation_rate": [
+   0.20709770138235606,
+   0.15328894537420779,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.3302582027444259,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ },
+ {
+  "key": "B_retuned_K1_loose_eta_s1234",
+  "strategy": "B_retuned",
+  "contract": "K1_loose_eta",
+  "seed": 1234,
+  "lambda_f": 20.0,
+  "violation": 0.2845103149153576,
+  "cost": 3.164727686793956,
+  "tier_completion": [
+   0.3988781164357622,
+   0.5821364018831938,
+   0.22603482182985984
+  ],
+  "tier_norm_delay": [
+   1.4286583973234,
+   1.1614697171990322,
+   2.5274749976795228
+  ],
+  "tier_p95_norm_delay": [
+   3.1165812364274608,
+   2.5607316181663204,
+   7.49248529865529
+  ],
+  "tier_starvation_rate": [
+   0.17161955528411188,
+   0.13420186754538496,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.28881959421632963,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ },
+ {
+  "key": "B_retuned_K1_loose_eta_s3234",
+  "strategy": "B_retuned",
+  "contract": "K1_loose_eta",
+  "seed": 3234,
+  "lambda_f": 20.0,
+  "violation": 0.29785491374077117,
+  "cost": 3.1595423743246136,
+  "tier_completion": [
+   0.3867242454433694,
+   0.5566533355850428,
+   0.2190270296329238
+  ],
+  "tier_norm_delay": [
+   1.4212876301152229,
+   1.1970723365661011,
+   2.6439773638655284
+  ],
+  "tier_p95_norm_delay": [
+   3.0553315342594236,
+   2.6428550934248447,
+   7.987593605882166
+  ],
+  "tier_starvation_rate": [
+   0.16880870042576196,
+   0.1534094813165623,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.30764946289500805,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ },
+ {
+  "key": "B_retuned_K2_tight_eta_s2234",
+  "strategy": "B_retuned",
+  "contract": "K2_tight_eta",
+  "seed": 2234,
+  "lambda_f": 100.0,
+  "violation": 0.2124446644666582,
+  "cost": 3.8255024407021865,
+  "tier_completion": [
+   0.46771302655113667,
+   0.7577692307076958,
+   0.21227663185074752
+  ],
+  "tier_norm_delay": [
+   1.3011135291307716,
+   0.9927694829156605,
+   2.6710038119499337
+  ],
+  "tier_p95_norm_delay": [
+   2.7295193673418563,
+   2.0610879887107747,
+   8.088314039305526
+  ],
+  "tier_starvation_rate": [
+   0.11305847220664088,
+   0.0603420415330698,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.21434416568476627,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ },
+ {
+  "key": "B_retuned_K3_tight_dly_s2234",
+  "strategy": "B_retuned",
+  "contract": "K3_tight_dly",
+  "seed": 2234,
+  "lambda_f": 50.0,
+  "violation": 0.26127327096678465,
+  "cost": 3.539133410154353,
+  "tier_completion": [
+   0.38705135857105233,
+   0.693668325502419,
+   0.22339742639278803
+  ],
+  "tier_norm_delay": [
+   1.3934241152351197,
+   1.015414623504641,
+   2.609551629911492
+  ],
+  "tier_p95_norm_delay": [
+   2.8655799838413434,
+   2.0008074946244165,
+   7.83899942369961
+  ],
+  "tier_starvation_rate": [
+   0.19246741662822991,
+   0.08868732401550888,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.2604828404650932,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ },
+ {
+  "key": "B_retuned_K2_tight_eta_s3234",
+  "strategy": "B_retuned",
+  "contract": "K2_tight_eta",
+  "seed": 3234,
+  "lambda_f": 100.0,
+  "violation": 0.18495320349298638,
+  "cost": 3.8069831373861787,
+  "tier_completion": [
+   0.5537880369710391,
+   0.7319870112691278,
+   0.21532851821011184
+  ],
+  "tier_norm_delay": [
+   1.2286098546600699,
+   0.998774755742137,
+   2.580912975614266
+  ],
+  "tier_p95_norm_delay": [
+   2.699403554594294,
+   1.9469423535025872,
+   7.6444977602440805
+  ],
+  "tier_starvation_rate": [
+   0.09472694526978576,
+   0.05682372580938226,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.1960098280325456,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ },
+ {
+  "key": "B_retuned_K2_tight_eta_s1234",
+  "strategy": "B_retuned",
+  "contract": "K2_tight_eta",
+  "seed": 1234,
+  "lambda_f": 100.0,
+  "violation": 0.19376144337035403,
+  "cost": 3.603589244833166,
+  "tier_completion": [
+   0.4817058117484299,
+   0.7351606346256655,
+   0.21296580597135623
+  ],
+  "tier_norm_delay": [
+   1.26697061170432,
+   0.9857023083906167,
+   2.6435561916951924
+  ],
+  "tier_p95_norm_delay": [
+   2.584036762098839,
+   1.9066637310739483,
+   7.932864926285183
+  ],
+  "tier_starvation_rate": [
+   0.10484871263274705,
+   0.05289714035006024,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.19290956621959343,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ },
+ {
+  "key": "B_retuned_K3_tight_dly_s1234",
+  "strategy": "B_retuned",
+  "contract": "K3_tight_dly",
+  "seed": 1234,
+  "lambda_f": 50.0,
+  "violation": 0.18960954884777073,
+  "cost": 3.6294636067552037,
+  "tier_completion": [
+   0.4944111936835948,
+   0.7489497825708545,
+   0.2097732616767186
+  ],
+  "tier_norm_delay": [
+   1.2660160702245455,
+   0.9848261225117022,
+   2.6768907727195717
+  ],
+  "tier_p95_norm_delay": [
+   2.6170519599273985,
+   1.9267594555454102,
+   8.083559368808586
+  ],
+  "tier_starvation_rate": [
+   0.1299744950397212,
+   0.07324997325084073,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.18680669776659817,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ },
+ {
+  "key": "B_retuned_K3_tight_dly_s3234",
+  "strategy": "B_retuned",
+  "contract": "K3_tight_dly",
+  "seed": 3234,
+  "lambda_f": 50.0,
+  "violation": 0.21299082222265764,
+  "cost": 3.427469060057601,
+  "tier_completion": [
+   0.463275985454749,
+   0.6816829421490656,
+   0.21161119214284566
+  ],
+  "tier_norm_delay": [
+   1.283587566264285,
+   1.027520314425135,
+   2.684327509169611
+  ],
+  "tier_p95_norm_delay": [
+   2.6039311652663106,
+   2.036029768585988,
+   8.121721772976642
+  ],
+  "tier_starvation_rate": [
+   0.14259081693695289,
+   0.10109446499406825,
+   0.0
+  ],
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "strict_contract_met": true,
+  "cold_start_cum_violation": 0.22625535786285247,
+  "total_burn_slots": 7000,
+  "burn_stable": true
+ }
+]

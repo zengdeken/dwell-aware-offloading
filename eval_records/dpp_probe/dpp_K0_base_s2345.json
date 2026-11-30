@@ -1,0 +1,59 @@
+{
+  "key": "dpp_K0_base_s2345",
+  "contract": "K0_base",
+  "seed": 2345,
+  "violation": 1.0738710783622287,
+  "cost": 2.028651741667671,
+  "tier_completion": [
+    0.378612354952092,
+    0.5538573400374643,
+    0.2044457056375331
+  ],
+  "tier_norm_delay": [
+    2.0162350403603266,
+    1.751568060899275,
+    2.861847736439015
+  ],
+  "tier_p95_norm_delay": [
+    5.949798178282924,
+    6.023255164235022,
+    9.171821483690007
+  ],
+  "tier_starvation_rate": [
+    0.3460806971929318,
+    0.2759008675934142,
+    0.0
+  ],
+  "strict_contract_met": false,
+  "completion_met": false,
+  "delay_met": false,
+  "full_contract_met": false,
+  "valid_full_contract_met": false,
+  "eta_margin": [
+    -0.0013876450479080038,
+    0.0038573400374642963
+  ],
+  "delay_margin": [
+    -0.016235040360326636,
+    -0.00156806089927497
+  ],
+  "stationarity_known": true,
+  "physical_stationary": true,
+  "price_stationary": true,
+  "contract_stationary": true,
+  "price_z_slopes_per_tier": [
+    0.000442643586952784,
+    -0.00014439928237868562
+  ],
+  "price_y_slopes_per_tier": [
+    1.376114621735845e-05,
+    -8.51237393361336e-06
+  ],
+  "cold_start_violation": 1.0646116541668627,
+  "total_burn_slots": 5000,
+  "burn_stable": true,
+  "solve_time_mean_ms": 39.74906256546576,
+  "solve_time_p95_ms": 41.446758806705475,
+  "xi_proxy_mean": 0.09344939068381579,
+  "wall_minutes": 4.0
+}
