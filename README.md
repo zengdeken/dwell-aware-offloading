@@ -5,7 +5,7 @@ Reference implementation and frozen evaluation records for the manuscript
 > **Dwell-Aware Block Training for Contract-Conditioned Offloading in
 > Multi-Tier Wireless Edge Networks**
 >
-> Submitted to *Ad Hoc Networks* (Elsevier); under review.
+> Submitted to *ICT Express* (Elsevier/KICS); under review.
 
 A single contract-conditioned PPO policy serves every quality-of-service tier
 of a wireless edge node. This repository contains the environment, the
@@ -157,7 +157,7 @@ If you use this code, please cite the manuscript:
             in Multi-Tier Wireless Edge Networks},
   author = {Zeng, Deken and Li, Hailong and Shen, Xieyang and Luo, Mei
             and Liu, Honggeng},
-  note   = {Manuscript submitted to Ad Hoc Networks},
+  note   = {Manuscript submitted to ICT Express},
   year   = {2026}
 }
 ```
